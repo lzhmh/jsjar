@@ -1,19 +1,19 @@
-//{"key": "商店","name": "🎰┃蜂蜜┃商店","type": 3,"api": "csp_Market","searchable": 0,"changeable": 0,"ext": "https://fm.t4tv.hz.cz/json/market.json","jar": "./libs/jar/app.jar"},
+//{"key": "app","name": "华影","type": 3,"api": "csp_Market","searchable": 0,"changeable": 0,"ext": "..market.json","jar": "./libs/jar/app.jar"},
 [
   {
-    "name": "推薦",
+    "name": "自编自用",
     "list": [
       {
-        "name": "影视仓_5.0.29_r",
-        "url": "https://pan.shangui.cc/f/MZ21Cy/%E5%BD%B1%E8%A7%86%E4%BB%93_5.0.29_r.apk",
-        "icon": "http://liucn.cc/box/img/dc01.jpg",
+        "name": "互传",
+        "url": "https://raw.githubusercontent.com/lzhmh/app/refs/heads/main/AirBridge-v2.29.apk",
+        "icon": "",
         "version": "通用版"
       },
       {
-        "name": "Player_5.0.29",
-        "url": "https://pan.shangui.cc/f/zogKi0/Player_5.0.29_%E5%86%85%E6%A4%8D%E7%89%88.apk",
-        "icon": "http://liucn.cc/box/img/duo.png",
-        "version": "内置版"
+        "name": "乒羽赛务",
+        "url": "https://raw.githubusercontent.com/lzhmh/app/refs/heads/main/%E7%BE%BD%E4%B9%92%E8%B5%9B%E5%8A%A1-V1.18.apk",
+        "icon": "blob:https://github.com/100b5387-da45-4f43-9fe5-a7dedbc59403",
+        "version": "通用版"
       }
     ]
   },
