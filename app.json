@@ -1,36 +1,36 @@
 [
-  {
-    "name": "自用版",
-    "list": [
-      {
-        "name": "羽乒赛务",
-        "url": "https://raw.githubusercontent.com/lzhmh/app/refs/heads/main/%E7%BE%BD%E4%B9%92%E8%B5%9B%E5%8A%A1-V1.18.apk",
-        "icon": "https://raw.githubusercontent.com/lzhmh/app/refs/heads/main/百事乒羽.jpg",
-        "version": "V1.18"
-      },
-	  {
-        "name": "互传",
-        "url": "https://raw.githubusercontent.com/lzhmh/app/refs/heads/main/AirBridge-v2.29.apk",
-        "icon": "blob:https://github.com/82d2c1c4-8de8-4230-aa7e-f89d6bf8276b",
-        "version": "V2.29"
-      }
-    ]
-  },
-  {
-    "name": "电视应用",
-    "list": [
-      {
-        "name": "电视桌面",
-        "url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.36/aerial-standard.apk",
-        "icon": "",
-        "version": "aerial2.36"
-      },
-      {
-        "name": "TVBox",
-        "url": "https://github.com/j4Uq/TVBoxOSC/releases/download/20261111-1518/TVBox_q215613905_20261111-1518-java64.apk",
-        "icon": "http://zjay.myds.me/jay/images/ystv.md.png",
-        "version": "[20261111-1518]"
-      }
-    ]
-  }
+	{
+		"name": "自用版",
+		"list": [
+			{
+				"name": "羽乒赛务",
+				"url": "https://raw.githubusercontent.com/lzhmh/app/refs/heads/main/%E7%BE%BD%E4%B9%92%E8%B5%9B%E5%8A%A1-V1.18.apk",
+				"icon": "https://raw.githubusercontent.com/lzhmh/app/refs/heads/main/百事乒羽.jpg",
+				"version": "V1.18"
+			},
+			{
+				"name": "互传",
+				"url": "https://raw.githubusercontent.com/lzhmh/app/refs/heads/main/AirBridge-v2.29.apk",
+				"icon": "blob:https://github.com/82d2c1c4-8de8-4230-aa7e-f89d6bf8276b",
+				"version": "V2.29"
+			}
+		]
+	},
+	{
+		"name": "电视应用",
+		"list": [
+			{
+				"name": "电视桌面",
+				"url": "https://github.com/pengchujin/aerial-tv/releases/download/v2.36/aerial-standard.apk",
+				"icon": "",
+				"version": "aerial2.36"
+			},
+			{
+				"name": "TVBox",
+				"url": "https://github.com/j4Uq/TVBoxOSC/releases/download/20261111-1518/TVBox_q215613905_20261111-1518-java64.apk",
+				"icon": "http://zjay.myds.me/jay/images/ystv.md.png",
+				"version": "[20261111-1518]"
+			}
+		]
+	}
 ]
